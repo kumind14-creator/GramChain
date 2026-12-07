@@ -1,4 +1,4 @@
-const CACHE_NAME = "gramchain-shell-v2";
+const CACHE_NAME = "gramchain-shell-v7";
 const APP_SHELL = [
   "/",
   "/index.html",
@@ -6,7 +6,11 @@ const APP_SHELL = [
   "/speaking-test.html",
   "/styles.css",
   "/speaking-test.css",
-  "/app.js",
+  "/gramchain-app.js",
+  "/gramchain-v2.js",
+  "/grammar-info.js",
+  "/app-features.js",
+  "/speaking-measures.js",
   "/practice-session.js",
   "/speaking-test.js",
   "/pwa.js",

@@ -399,3 +399,54 @@ body:has(.speaking-setup-screen) .speaking-shell { padding-top: 18px; padding-bo
     font-size: 1.6rem;
   }
 }
+
+.speaking-instruction-steps {
+  margin: 0 0 12px;
+  padding-left: 1.4em;
+  line-height: 1.55;
+}
+
+.speaking-instruction-steps li + li {
+  margin-top: 4px;
+}
+
+.speaking-hint {
+  margin: 8px 0 4px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.05);
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.speaking-measure-ok {
+  color: #1a6d43;
+  font-weight: 700;
+}
+
+/* Review of the answers at the end of the test */
+.speaking-review { display: grid; gap: 14px; margin: 8px 0 20px; }
+.speaking-review h3 { margin: 0; }
+.speaking-review-note { margin: 0; color: var(--speaking-muted); font-size: 0.95rem; }
+.speaking-review-total { margin: 0; font-weight: 700; }
+.speaking-review-item { background: var(--speaking-paper); border: 1px solid var(--speaking-line); border-left: 5px solid var(--speaking-line); border-radius: 14px; padding: 14px 16px; display: grid; gap: 8px; }
+.speaking-review-item p { margin: 0; }
+.speaking-review-correct { border-left-color: var(--speaking-accent); }
+.speaking-review-review { border-left-color: #c08a2c; }
+.speaking-review-incorrect { border-left-color: var(--speaking-danger); }
+.speaking-review-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; }
+.speaking-review-status { font-weight: 700; }
+.speaking-review-correct .speaking-review-status { color: var(--speaking-accent); }
+.speaking-review-review .speaking-review-status { color: #8a5f12; }
+.speaking-review-incorrect .speaking-review-status { color: var(--speaking-danger); }
+.speaking-review-prompt { color: var(--speaking-muted); }
+.speaking-review-label { color: var(--speaking-muted); margin-right: 6px; }
+.speaking-diff-missing { background: #f6dede; color: var(--speaking-danger); text-decoration: underline; border-radius: 3px; padding: 0 1px; }
+.speaking-diff-extra { background: #fbe9c6; color: #7a5310; border-radius: 3px; padding: 0 1px; }
+.speaking-review-forms { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.speaking-form-chip { border-radius: 999px; padding: 2px 10px; font-size: 0.92rem; border: 1px solid var(--speaking-line); }
+.speaking-form-chip.ok { background: var(--speaking-soft); color: var(--speaking-accent-strong); }
+.speaking-form-chip.bad { background: #f6dede; color: var(--speaking-danger); border-color: #e6c3c3; }
+.speaking-review-score { font-weight: 700; margin-left: 4px; }
+.speaking-review-audio { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.speaking-review-audio audio { max-width: 100%; height: 36px; }
